@@ -1,0 +1,13 @@
+{
+  "chainId": 101,
+  "address": "9V1twZazRXxkfESvoibY35Y92Nurpeu2dfiXqB7M36Y4",
+  "symbol": "LABOSSE",
+  "name": "LABOSSE",
+  "decimals": 9,
+  "logoURI": "https://raw.githubusercontent.com/BOSSEcoin/token-list/main/assets/mainnet/logo.png",
+  "tags": ["meme", "community", "solana"],
+  "extensions": {
+    "twitter": "https://x.com/TheBOSSEcoin",
+    "discord": "https://discord.gg/9vUEsn5n"
+  }
+}
